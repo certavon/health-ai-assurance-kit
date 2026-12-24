@@ -19,10 +19,11 @@ It maps the Coalition for Health AI (CHAI) governance framework — four domains
 | `SOURCES.md` | Every instrument cited, with access type and the date it was last checked | current |
 | `docs/sources-to-acquire.md` | What still has to be obtained, and what each one unblocks | current |
 | `impact-assessment/` | Impact assessment method for one clinical AI system, worked through on a sepsis early-warning model | draft; thresholds are placeholders |
-| `readiness-assessment/` | RUAIH readiness questionnaire and scorer | planned |
-| `vendor-assessment/` | Health-AI vendor due-diligence template | planned |
-| `policy-templates/` | AI policy, intake form, clinician disclosure script, human-review attestation | planned |
-| `evidence-map/` | Which artifact proves each control, owner, cadence | planned |
+| `readiness-assessment/` | RUAIH readiness questionnaire (33 questions, one per certification EP) and a scorer that writes a gap report | draft; questions paraphrase the May 2026 final draft |
+| `evidence-map/` | The 69 artifacts that prove the 40 controls, each with a suggested owner role and cadence | draft; owners and most cadences are the author's suggestions |
+| `vendor-assessment/` | Health-AI vendor due-diligence questionnaire: 30 questions with the evidence to request and the red flags | draft; author's method |
+| `policy-templates/` | AI policy, intake form, patient disclosure script, human-review attestation | draft templates; not reviewed by counsel |
+| `tools/` | `check_consistency.py`: checks that every ID and cross-reference in the kit points at something real | current |
 
 ## What it can do today
 
@@ -30,11 +31,21 @@ The crosswalk is at control level: 40 rows, one per CHAI baseline operational co
 
 To use it now: open `crosswalk/crosswalk.csv`, drop the columns for instruments that don't apply to you, and for each of the 40 rows mark whether the evidence artifact exists, exists but is stale, or doesn't exist. Roll up by CHAI domain; the domain with the most gaps is the first remediation sprint.
 
+The other folders work from that spine, in this order:
+
+1. `readiness-assessment/`: answer 33 questions, one per certification EP, and run the scorer. It lists every element where evidence is missing, stale or only claimed.
+2. `evidence-map/`: for each open element, find the artifact that closes it, the role that usually owns it and how often it is refreshed.
+3. `policy-templates/` and `vendor-assessment/`: first drafts of the artifacts most programs are missing: the AI policy, the intake form, the patient disclosure, the human-review record and the vendor questionnaire.
+4. `impact-assessment/`: for a higher-risk clinical tool, the assessment that decides whether it goes live.
+
+Run `python3 tools/check_consistency.py` after any edit to confirm the files still agree with each other.
+
 ## What it is not yet
 
 - Not tiered. CHAI ranks its controls primary/secondary/tertiary by consensus; that tier is not yet in the file.
 - Not a complete map in either direction. Four certification EPs have no CHAI control (RUAIH.03.01.01 EP3 and EP4, RUAIH.04.01.01 EP4, RUAIH.05.01.01 EP3) and three CHAI controls have no EP of their own (4.2.5, 4.3.1, 4.3.5). Both lists are in `crosswalk/README.md`.
 - Not verified end to end. `crosswalk/verification.csv` records, per cell, whether the mapping was checked against primary text, a secondary summary, or not at all. Read it before relying on any cell.
+- Not field-tested. The readiness questionnaire, evidence map, vendor questionnaire and templates are first drafts. None has been through a real assessment, a clinician's review or counsel's review.
 - Not legal or regulatory advice, and not endorsed by Joint Commission, CHAI, URAC, NIST, ISO, FDA, or the State of Texas.
 
 ## License notes

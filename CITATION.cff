@@ -6,6 +6,6 @@ authors:
   - family-names: Cakmak
     given-names: Bedrettin
 license: MIT
-date-released: "2026-10-10"
-version: 0.0.1
+date-released: "2026-12-24"
+version: 0.2.0
 repository-code: "https://github.com/certavon/health-ai-assurance-kit"

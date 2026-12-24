@@ -1,0 +1,70 @@
+artifact_id,chai_control_id,artifact,ruaih_eps_via_control,suggested_owner_role,cadence,cadence_basis,kit_template
+E01,1.1,Approved AI policy,RUAIH.03.01.01 EP5; RUAIH.03.01.01 EP6,Accountable executive for AI,Review at least annually,S3,policy-templates/ai-policy.md
+E02,1.1,Approval record,RUAIH.03.01.01 EP5; RUAIH.03.01.01 EP6,Accountable executive for AI,At each approval,author,
+E03,1.1,Distribution record,RUAIH.03.01.01 EP5; RUAIH.03.01.01 EP6,Compliance officer,At each policy version,author,
+E04,1.2,"Policy sections defining AI, scope and approval path",RUAIH.03.01.01 EP1; RUAIH.03.01.01 EP2,AI governance committee chair,Review at least annually,S3,policy-templates/ai-policy.md
+E05,1.3,Named policy owner,RUAIH.01.01.01 EP1; RUAIH.03.01.01 EP6,Accountable executive for AI,Update on change of owner,author,policy-templates/ai-policy.md
+E06,1.3,Review cadence in the policy,RUAIH.01.01.01 EP1; RUAIH.03.01.01 EP6,AI governance committee chair,Review at least annually,S3,policy-templates/ai-policy.md
+E07,2.1,RACI,RUAIH.01.01.01 EP1; RUAIH.08.01.01 EP1,AI governance committee chair,Annual and on reorganization,author,
+E08,2.1,Role descriptions,RUAIH.01.01.01 EP1; RUAIH.08.01.01 EP1,Workforce education lead,Annual and on reorganization,author,
+E09,2.1,Training records,RUAIH.01.01.01 EP1; RUAIH.08.01.01 EP1,Workforce education lead,"Initially, then at least every two years or on significant change",S3,
+E10,2.2,Committee charter,RUAIH.01.01.01 EP1,Accountable executive for AI,Annual,author,
+E11,2.2,Membership,RUAIH.01.01.01 EP1,AI governance committee chair,On change of member,author,
+E12,2.2,Minutes,RUAIH.01.01.01 EP1,AI governance committee chair,Each meeting,author,
+E13,2.3,Intake form and log,RUAIH.01.01.01 EP1; RUAIH.06.01.01 EP1; RUAIH.07.01.01 EP1,AI governance committee chair,Per request; log reviewed monthly,author,policy-templates/ai-intake-form.md
+E14,2.3,Incident and feedback log,RUAIH.01.01.01 EP1; RUAIH.06.01.01 EP1; RUAIH.07.01.01 EP1,Quality and patient safety lead,Per event; log reviewed monthly,author,
+E15,2.4,Escalation protocol,RUAIH.01.01.01 EP3; RUAIH.07.01.01 EP3; RUAIH.07.01.01 EP4,Quality and patient safety lead,Annual,author,
+E16,2.4,Escalation records,RUAIH.01.01.01 EP3; RUAIH.07.01.01 EP3; RUAIH.07.01.01 EP4,Quality and patient safety lead,Per event,author,
+E17,3.1,Security architecture document,RUAIH.02.01.01 EP2; RUAIH.04.01.01 EP7,CISO,Annual and on architecture change,author,
+E18,3.1,Encryption standard,RUAIH.02.01.01 EP2; RUAIH.04.01.01 EP7,CISO,Annual,author,
+E19,3.2,Scan schedule,RUAIH.04.01.01 EP6,CISO,Organization-defined timeframe,S3,
+E20,3.2,Scan and pen-test reports,RUAIH.04.01.01 EP6,CISO,Each scan or test cycle,author,
+E21,3.3,"AI asset register with datasets, models, tools",RUAIH.04.01.01 EP5,Data governance lead,Updated on change; reconciled quarterly,author,
+E22,3.4,AI security test plan,RUAIH.04.01.01 EP7,CISO,"Annual, by risk tier",author,
+E23,3.4,Adversarial test results,RUAIH.04.01.01 EP7,CISO,Each test cycle,author,
+E24,3.5,Applied Model Card per solution,RUAIH.04.01.01 EP5; RUAIH.06.01.01 EP1,System owner (per solution),At intake and at each version,author,
+E25,3.6,"AI inventory with owner, risk tier, status",RUAIH.04.01.01 EP5,AI governance committee chair,Updated on change; reconciled quarterly,author,
+E26,3.7,Validation environment description,RUAIH.01.01.01 EP2; RUAIH.04.01.01 EP3,CMIO,Annual,author,
+E27,3.7,Baseline test suite,RUAIH.01.01.01 EP2; RUAIH.04.01.01 EP3,CMIO,Annual and on new tool type,author,
+E28,3.8,Audit plan,RUAIH.01.01.01 EP2; RUAIH.02.01.01 EP1,CISO,Annual,author,
+E29,3.8,Access control standard,RUAIH.01.01.01 EP2; RUAIH.02.01.01 EP1,CISO,Annual,author,
+E30,3.9,Competency framework,RUAIH.01.01.01 EP1; RUAIH.08.01.01 EP1,Workforce education lead,Annual,author,
+E31,3.9,Qualification matrix,RUAIH.01.01.01 EP1; RUAIH.08.01.01 EP1,Workforce education lead,Annual,author,
+E32,3.10,Per-solution training decision,RUAIH.08.01.01 EP1; RUAIH.08.01.01 EP2,System owner (per solution),At intake and on significant change,author,policy-templates/ai-intake-form.md
+E33,3.10,Completion records,RUAIH.08.01.01 EP1; RUAIH.08.01.01 EP2,Workforce education lead,"Initially, then at least every two years or on significant change",S3,
+E34,4.1.1,Intended-use statement per solution,RUAIH.04.01.01 EP5; RUAIH.06.01.01 EP1,System owner (per solution),At intake and on change of use,author,policy-templates/ai-intake-form.md
+E35,4.1.2,Responsible-AI principles document,RUAIH.03.01.01 EP1,Accountable executive for AI,Review at least annually,S3,policy-templates/ai-policy.md
+E36,4.1.2,Lifecycle objectives,RUAIH.03.01.01 EP1,AI governance committee chair,Annual,author,
+E37,4.1.3,Evaluation reports against each principle,RUAIH.04.01.01 EP3,System owner (per solution),Before deployment and at each version,author,
+E38,4.1.4,Monitoring plan per solution,RUAIH.06.01.01 EP2,System owner (per solution),At deployment; reviewed annually,author,
+E39,4.1.5,Performance dashboard,RUAIH.06.01.01 EP2; RUAIH.01.01.01 EP3,System owner (per solution),Continuous; reviewed monthly,author,
+E40,4.1.5,Anomaly alert records,RUAIH.06.01.01 EP2; RUAIH.01.01.01 EP3,System owner (per solution),Per alert,author,
+E41,4.1.5,Review sign-offs,RUAIH.06.01.01 EP2; RUAIH.01.01.01 EP3,AI governance committee chair,Each review,author,
+E42,4.1.6,Stakeholder communication records,RUAIH.03.01.01 EP6; RUAIH.09.01.01 EP1,AI governance committee chair,At each policy or process change,author,
+E43,4.2.1,Risk categorization record per solution,RUAIH.04.01.01 EP1,System owner (per solution),Before deployment; reviewed annually and on change,author,policy-templates/ai-intake-form.md
+E44,4.2.2,Risk categorization procedure,RUAIH.04.01.01 EP2,AI governance committee chair,Annual,author,
+E45,4.2.3,Risk assessment report for each higher-risk solution,RUAIH.05.01.01 EP1; RUAIH.04.01.01 EP3,System owner (per solution),Before deployment; reviewed annually and on change,author,impact-assessment/README.md
+E46,4.2.4,Risk assessment procedure,RUAIH.04.01.01 EP2,AI governance committee chair,Annual,author,
+E47,4.2.4,Retention record,RUAIH.04.01.01 EP2,Compliance officer,Per retention schedule,author,
+E48,4.2.5,AI system impact assessment,RUAIH.05.01.01 EP1 (nearest; no EP of its own),System owner (per solution),Before launch and at each reassessment trigger,author,impact-assessment/README.md
+E49,4.3.1,Data acquisition register,RUAIH.02.01.01 EP4 (nearest; no EP of its own),Data governance lead,Updated at each acquisition; reconciled quarterly,author,
+E50,4.3.2,Contract clause library,RUAIH.02.01.01 EP3; RUAIH.02.01.01 EP4,General counsel,Annual,author,
+E51,4.3.2,Executed BAAs and DUAs,RUAIH.02.01.01 EP3; RUAIH.02.01.01 EP4,Vendor management lead,At contracting and renewal,author,
+E52,4.3.3,De-identification policy,RUAIH.02.01.01 EP1,Privacy officer,Annual,author,
+E53,4.3.3,Expert determination or safe-harbor record,RUAIH.02.01.01 EP1,Privacy officer,"Per dataset, before any training use",author,
+E54,4.3.4,Data quality and bias evaluation reports,RUAIH.05.01.01 EP2,Data governance lead,"Organization-defined timeframe, by risk tier",S3,
+E55,4.3.4,Named owner,RUAIH.05.01.01 EP2,Data governance lead,Update on change of owner,author,
+E56,4.3.5,Data preparation SOP,RUAIH.05.01.01 EP2 (nearest; no EP of its own),Data governance lead,Annual,author,
+E57,4.4.1,Vendor assessment,RUAIH.05.01.01 EP1; RUAIH.06.01.01 EP1; RUAIH.02.01.01 EP3,Vendor management lead,"At intake, renewal and each major version",author,vendor-assessment/vendor-questionnaire.csv
+E58,4.4.1,Limitation disclosures,RUAIH.05.01.01 EP1; RUAIH.06.01.01 EP1; RUAIH.02.01.01 EP3,Vendor management lead,At intake and each major version,author,vendor-assessment/vendor-questionnaire.csv
+E59,4.4.1,Contract mitigation clauses,RUAIH.05.01.01 EP1; RUAIH.06.01.01 EP1; RUAIH.02.01.01 EP3,General counsel,At contracting and renewal,author,
+E60,4.5.1,Training content and completion records,RUAIH.08.01.01 EP1; RUAIH.08.01.01 EP2,Workforce education lead,"Initially, then at least every two years or on significant change",S3,
+E61,4.5.2,NPP with AI language,RUAIH.09.01.01 EP2,Privacy officer,On change in AI use of PHI,author,
+E62,4.5.3,Disclosure script,RUAIH.09.01.01 EP1,CMIO,Annual and on change in law,author,policy-templates/clinician-disclosure-script.md
+E63,4.5.3,Consent form where used,RUAIH.09.01.01 EP1,General counsel,Annual and on change in law,author,
+E64,4.5.3,Disclosure log,RUAIH.09.01.01 EP1,Compliance officer,Per disclosure; sampled quarterly,author,
+E65,4.5.4,AI incident procedure,RUAIH.07.01.01 EP1; RUAIH.07.01.01 EP3; RUAIH.07.01.01 EP4,Quality and patient safety lead,Annual,author,
+E66,4.5.4,Incident records,RUAIH.07.01.01 EP1; RUAIH.07.01.01 EP3; RUAIH.07.01.01 EP4,Quality and patient safety lead,Per event,author,
+E67,4.5.5,Legal review record for incident communications,RUAIH.07.01.01 EP4; RUAIH.02.01.01 EP1,General counsel,Per communication,author,
+E68,4.5.6,Whistleblower policy,RUAIH.07.01.01 EP2,Compliance officer,Annual,author,
+E69,4.5.6,Anonymous reporting channel,RUAIH.07.01.01 EP2,Compliance officer,Continuous; tested annually,author,

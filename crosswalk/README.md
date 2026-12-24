@@ -18,7 +18,7 @@ Columns:
 
 Source IDs are defined in `../SOURCES.md`. `verification.csv` has one line per cell: `status` is `primary`, `secondary`, `unverified`, or `author`, with source, date and note. Where a cell names an instrument's element and the status is `primary`, that means the element exists as named; the *assignment* of that element to this control is the author's judgment and is open to challenge by pull request.
 
-## Open items before v0.2
+## Open items
 
 - [x] Expand from 8 domain rows to 40 control rows (CHAI baseline controls, Oct 2026)
 - [x] Joint Commission certification manual obtained (2026-10-19); `ruaih_certification` filled at EP level
