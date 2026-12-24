@@ -1,0 +1,34 @@
+q_id,standard,ep,answer,evidence_ref,evidence_date,owner,note
+Q01,RUAIH.01.01.01,EP1,yes,AI Governance Committee charter v1.2,2026-03-10,CMIO,
+Q02,RUAIH.01.01.01,EP2,partial,FY27 budget line for validation staff,2026-09-01,CFO,No monitoring tooling funded yet
+Q03,RUAIH.01.01.01,EP3,yes,Board quality committee minutes,2025-10-14,CMIO,
+Q04,RUAIH.02.01.01,EP1,yes,"HIPAA risk analysis 2026, section 7",2026-06-30,Privacy officer,
+Q05,RUAIH.02.01.01,EP2,partial,NIST CSF self-assessment,2026-02-15,CISO,AI tools not yet in scope of the assessment
+Q06,RUAIH.02.01.01,EP3,yes,BAA register; clause checklist,2026-08-01,General counsel,
+Q07,RUAIH.02.01.01,EP4,na,,,Data governance lead,No AI tool uses data outside HIPAA; confirmed against the inventory 2026-11-02
+Q08,RUAIH.03.01.01,EP1,partial,AI policy v1.0 section 2,2026-04-01,CMIO,Embedded EHR features not inventoried
+Q09,RUAIH.03.01.01,EP2,yes,AI policy v1.0 section 5,2026-04-01,CMIO,
+Q10,RUAIH.03.01.01,EP3,no,,,CMIO,Ethics and cybersecurity did not review
+Q11,RUAIH.03.01.01,EP4,,,,,
+Q12,RUAIH.03.01.01,EP5,yes,Executive committee approval memo,2026-04-15,CEO,
+Q13,RUAIH.03.01.01,EP6,yes,Intranet policy page; review log,2026-04-15,Compliance officer,
+Q14,RUAIH.04.01.01,EP1,partial,Risk categorization for 6 of 11 tools,2026-10-01,CMIO,5 tools deployed before the procedure existed
+Q15,RUAIH.04.01.01,EP2,yes,Categorization procedure v1,,CMIO,
+Q16,RUAIH.04.01.01,EP3,partial,Vendor validation summaries,2026-07-20,CMIO,No local verification done
+Q17,RUAIH.04.01.01,EP4,no,,,CMIO,No pilot criteria defined
+Q18,RUAIH.04.01.01,EP5,yes,AI inventory export,2026-12-01,CMIO,
+Q19,RUAIH.04.01.01,EP6,yes,Quarterly scan report,2026-11-15,CISO,
+Q20,RUAIH.04.01.01,EP7,no,,,CISO,No AI-specific testing or vendor evidence on file
+Q21,RUAIH.05.01.01,EP1,partial,Vendor limitation disclosures for 3 tools,2026-05-05,CMIO,
+Q22,RUAIH.05.01.01,EP2,no,,,Data governance lead,No results by patient group
+Q23,RUAIH.05.01.01,EP3,,,,,
+Q24,RUAIH.06.01.01,EP1,yes,Intake log; vendor questionnaires,2026-09-30,Vendor management,
+Q25,RUAIH.06.01.01,EP2,yes,Sepsis model monitoring report,2025-08-01,CMIO,
+Q26,RUAIH.07.01.01,EP1,yes,Safety event system: AI category added,2026-06-01,Quality lead,
+Q27,RUAIH.07.01.01,EP2,yes,Non-retaliation policy HR-014,2024-02-01,Compliance officer,
+Q28,RUAIH.07.01.01,EP3,yes,Two investigation records,2026-10-20,Quality lead,
+Q29,RUAIH.07.01.01,EP4,partial,Leadership briefing,2026-10-28,Quality lead,No process for telling patients
+Q30,RUAIH.08.01.01,EP1,partial,AI literacy module,2026-05-01,Education lead,No tool-specific training
+Q31,RUAIH.08.01.01,EP2,yes,LMS completion export,,Education lead,
+Q32,RUAIH.09.01.01,EP1,partial,Draft disclosure script,2026-11-10,CMIO,No opt-out procedure
+Q33,RUAIH.09.01.01,EP2,yes,,,Privacy officer,
